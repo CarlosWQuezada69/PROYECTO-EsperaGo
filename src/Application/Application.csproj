@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
+    <PackageReference Include="FluentValidation" Version="11.9.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.9.0" />
+    <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.0" />
+    <PackageReference Include="MediatR" Version="12.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BuildingBlocks.Domain\BuildingBlocks.Domain.csproj" />
+    <ProjectReference Include="..\Infrastructure\Infrastructure.csproj" />
+    <ProjectReference Include="..\Modules.Empleados\Modules.Empleados.csproj" />
+    <ProjectReference Include="..\Modules.Sucursales\Modules.Sucursales.csproj" />
+    <ProjectReference Include="..\Modules.Turnos\Modules.Turnos.csproj" />
+    <ProjectReference Include="..\Modules.Servicios\Modules.Servicios.csproj" />
+    <ProjectReference Include="..\Modules.Escritorios\Modules.Escritorios.csproj" />
+    <ProjectReference Include="..\Modules.Horarios\Modules.Horarios.csproj" />
+    <ProjectReference Include="..\Modules.Pantallas\Modules.Pantallas.csproj" />
+    <ProjectReference Include="..\Modules.Usuarios\Modules.Usuarios.csproj" />
+    <ProjectReference Include="..\Modules.Mensajes\Modules.Mensajes.csproj" />
+    <ProjectReference Include="..\Modules.Reportes\Modules.Reportes.csproj" />
+    <ProjectReference Include="..\Modules.Clientes\Modules.Clientes.csproj" />
+  </ItemGroup>
+
+</Project>
